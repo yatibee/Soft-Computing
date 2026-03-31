@@ -1,0 +1,8 @@
+streamlit
+numpy<2
+pandas
+scikit-learn
+tensorflow
+scikeras
+tensorboard
+setuptools<70.0.0
